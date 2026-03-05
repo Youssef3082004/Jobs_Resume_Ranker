@@ -1,3 +1,4 @@
 __pycache__
-Dataset
+Dataset/*.csv
+Dataset/Resumes/
 all-MiniLM-L6-v2
